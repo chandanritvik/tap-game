@@ -1,0 +1,9 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Build output (APKs are regenerated, not tracked)
+build/
+
+# OS files
+.DS_Store
