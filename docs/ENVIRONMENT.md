@@ -11,7 +11,7 @@ adjust them to your own machine.
 | Java | Temurin 17 |
 | Android SDK | `$ANDROID_HOME` (build-tools include `aapt`) |
 | Debug keystore | Godot's default debug keystore, password `android` (auto-used by export) |
-| Test device | a physical Android phone (Android 17), portrait 1220x2712 |
+| Test device | a physical Android phone (portrait) |
 
 Assumptions:
 - `godot` and `adb` are available on `PATH`.

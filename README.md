@@ -67,3 +67,7 @@ launches, and the tap / reset flow works.
 - [Progress](docs/PROGRESS.md)
 - [Roadmap](docs/ROADMAP.md)
 - [Known issues](docs/KNOWN_ISSUES.md)
+
+## License
+
+MIT — see [LICENSE](LICENSE).
